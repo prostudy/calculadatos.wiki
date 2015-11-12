@@ -1,9 +1,50 @@
 <img src="http://calculadatos.getsir.mx/descargas/images/logo.png" width="35%">
 <hr>
-###Manual para el desarrollador
+##Manual para el desarrollador
 
 El **manual completo para el  desarrollador** está disponible en la página oficial:
-<a href="http://calculadatos.getsir.mx/descargas/ManualdelDesarrollador.pdf"target="_blank">Manual para el desarollador.</a>
+<a href="http://calculadatos.getsir.mx/descargas/ManualdelDesarrollador.pdf"target="_blank">Manual para el desarrollador.</a>
+
+##Configuración avanzada
+####Probar el proyecto por medio de un navegador web.
+Antes de poder probar el proyecto es necesario configurar el ambiente de trabajo, para lo cual se necesitará instalar algunos paquetes.
+
+Nota: Se considera que el ambiente de trabajo será un sistema operativo Mac OS X. Sin embargo, también puede ejecutarse esta guía sobre sistemas operativos Windows.
+
+1.- **Instalar Node JS**.-  Ingresar a la página oficial de [Node JS] (https://nodejs.org/en/) y descargar la versión estable.
+
+2.- **Instalar cordova y ionic framework**.- Utilizando una Terminal ejecutar el siguiente comando:
+
+> ` $ npm install -g cordova ionic `
+
+> Se deben tener permisos de administrador para instalar estos paquetes.
+Para mayor información consultar la página oficial de Ionic Framework http://ionicframework.com/getting-started/
+
+3.- **Clonar** el repositorio privado en donde se encuentra el proyecto o en su defecto descargar el [zip con los archivos] (https://github.com/prostudy/calculadatos/archive/master.zip).
+>  `$ git clone https://github.com/prostudy/calculadatos.git `
+
+4.- Ingresar por medio de una Terminal al directorio en donde han sido extraídos los archivos de la aplicación, por ejemplo:
+>  `$/A/X/x/h/>cd CalculaDatos `
+
+>  `$/A/X/x/h/CalculaDatos> `
+
+5.- **Ejecutar** el comando *ionic serve* para lanzar la aplicación en modo web:
+>  `$/A/X/x/h/CalculaDatos> ionic serve`
+
+>Hay que esperar a que la aplicación sea ejecutada en un navegador automáticamente.
+
+>Disminuir el tamaño de la pantalla del navegador para simular el tamaño de pantalla de un dispositivo móvil.
+
+>Si se cuenta con las herramientas de desarrollador, como las que se integran en el navegador Chrome, se puede emular un dispositivo móvil como se muestra en la siguiente pantalla.
+
+<img src="http://calculadatos.getsir.mx/descargas/images/appweb.png"/>
+
+<hr>
+####Probar el proyecto utilizando Xcode (plataforma iOS)
+1.- Descargar el archivo zip que contiene todos los [archivos del proyecto Xcode.](http://calculadatos.getsir.mx/descargas/ios.zip)
+
+
+
 
 ### Enlaces de referencia:
 
