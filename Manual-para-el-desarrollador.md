@@ -7,6 +7,7 @@
 * [Ejecutar y validar el funcionamiento del proyecto.](#config)
 * [Agregar las plataformas Android e iOS.](#android)
 * [Probar sobre dispositivos iOS](#devices)
+* [Enlaces de ayuda](#help)
 
 <hr>
 <a name="manual" />
@@ -78,7 +79,7 @@ Para detener la aplicación en modo web se debe escribir la letra **q** y presio
 ##Agregar las plataformas Android e iOS
 Una vez que se han descargado los archivos del repositorio, se generan los archivos para cada plataforma.
 
-6.- Construir el proyecto para Android ejecutar **ionic platform add android**. 
+6.- Agregar al proyecto la plataforma Android, para ello se ejecuta **ionic platform add android**. 
 > ` $/A/X/x/h/CalculaDatos>ionic platform add android `
 <img src="http://calculadatos.getsir.mx/descargas/images/addplatformAdnroid.png"/>
 
@@ -109,7 +110,7 @@ Por último, instalar:
 <img src="http://calculadatos.getsir.mx/descargas/images/install3.png" width="20%"/>
 
 
-9.-Construir el proyecto para iOS ejecutar **ionic platform add ios**. 
+9.- Para plataformas iOS se agrega y se construye el proyecto con los siguientes comandos **ionic platform add ios**. 
 > ` $/A/X/x/h/CalculaDatos>ionic platform add ios `
 
 > ` $/A/X/x/h/CalculaDatos>ionic build ios `
@@ -118,7 +119,7 @@ En este punto se generan los archivos necesarios para publicar nuestra aplicaci�
 
 <img src="http://calculadatos.getsir.mx/descargas/images/xcodeapp.png" width="35%"/>
 
-Se puede ejecutar el proyecto sobre un simulador iPhone 4 (8.1) o superior.
+Se puede ejecutar el proyecto sobre un simulador iPhone 6 (8.1) o superior.
 
 <img src="http://calculadatos.getsir.mx/descargas/images/runxcode.png" width="35%"/>
 
@@ -141,8 +142,8 @@ Ionic framework soporta desde iOS 6+, and Android 4.0+. sin embargo debido a la 
 Para más información consultar [Documentación de Ionic Framework](http://ionicframework.com/docs/guide/installation.html)
 
 
-
-### Enlaces de referencia:
+<a name="help"/>
+### Enlaces de ayuda
 
 * <a href="http://ionicframework.com/" target="_blank">Página inicial de Ionic</a>
 * <a href="https://ccoenraets.github.io/ionic-tutorial/index.html" target="_blank">Ionic Framework Tutorial</a>
