@@ -2,9 +2,18 @@
 <hr>
 ##Manual para el desarrollador
 
+##Tabla de contenidos
+* [Manual para el desarrollador](#manual)
+* [Probar el proyecto por medio de un navegador web](#web)
+* [Probar el proyecto utilizando Xcode (plataforma iOS)](#ios)
+
+<hr>
+<a name="manual" />
 El **manual completo para el  desarrollador** está disponible en la página oficial:
 <a href="http://calculadatos.getsir.mx/descargas/ManualdelDesarrollador.pdf"target="_blank">Manual para el desarrollador.</a>
 
+
+<a name="web" />
 ##Configuración avanzada
 ####Probar el proyecto por medio de un navegador web.
 Antes de poder probar el proyecto es necesario configurar el ambiente de trabajo, para lo cual se necesitará instalar algunos paquetes.
@@ -40,6 +49,7 @@ Para mayor información consultar la página oficial de Ionic Framework http://i
 <img src="http://calculadatos.getsir.mx/descargas/images/appweb.png"/>
 
 <hr>
+<a name="ios" />
 ####Probar el proyecto utilizando Xcode (plataforma iOS)
 1.- Descargar el archivo zip que contiene todos los [archivos del proyecto Xcode.](http://calculadatos.getsir.mx/descargas/ios.zip)
 
@@ -53,9 +63,7 @@ Para mayor información consultar la página oficial de Ionic Framework http://i
 
 <img src="http://calculadatos.getsir.mx/descargas/images/runios.png" width="30%"/>
 
-
-
-
+<hr>
 
 ### Enlaces de referencia:
 
