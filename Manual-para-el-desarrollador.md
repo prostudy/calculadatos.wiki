@@ -43,6 +43,17 @@ Para mayor información consultar la página oficial de Ionic Framework http://i
 ####Probar el proyecto utilizando Xcode (plataforma iOS)
 1.- Descargar el archivo zip que contiene todos los [archivos del proyecto Xcode.](http://calculadatos.getsir.mx/descargas/ios.zip)
 
+2.- Extraer el contenido de la carpeta y abrir el archivo principal CalculaDatos.xcodeproj del proyecto utilizando el entorno de desarrollo Xcode:
+
+<img src="http://calculadatos.getsir.mx/descargas/images/xcodeapp.png" width="35%"/>
+
+3.- Ejecutar el proyecto sobre un simulador iPhone 4 (8.1) o superior.
+
+<img src="http://calculadatos.getsir.mx/descargas/images/runxcode.png" width="35%"/>
+
+<img src="http://calculadatos.getsir.mx/descargas/images/runios.png" width="30%"/>
+
+
 
 
 
