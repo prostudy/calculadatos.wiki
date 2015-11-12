@@ -125,6 +125,11 @@ Se puede ejecutar el proyecto sobre un simulador iPhone 4 (8.1) o superior.
 
 <hr>
 
+##Versiones de sistemas operativos soportadas
+Ionic framework soporta desde iOS 6+, and Android 4.0+. sin embargo debido a la gran cantidad de dispositivos Android, es posible que en algunos no llegue a funcionar al 100%.
+
+Para más información consultar [Documentación de Ionic Framework](http://ionicframework.com/docs/guide/installation.html)
+
 ### Enlaces de referencia:
 
 * <a href="http://ionicframework.com/" target="_blank">Página inicial de Ionic</a>
