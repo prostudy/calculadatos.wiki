@@ -3,19 +3,34 @@
 ##Manual para el desarrollador
 
 ##Tabla de contenidos
-* [Descargar Manual para el desarrollador](#manual)
-* [Configuración avanzada para desarrollo](#config)
-* [Agregar las plataformas Android e iOS](#android)
+* [Descargar Manual para el desarrollador.](#manual)
+* [Ejecutar y validar el funcionamiento del proyecto.](#config)
+* [Agregar las plataformas Android e iOS.](#android)
 
 <hr>
 <a name="manual" />
 ##Descargar Manual para el desarrollador
 El **manual completo para el  desarrollador** está disponible en la página oficial:
 <a href="http://calculadatos.getsir.mx/descargas/ManualdelDesarrollador.pdf"target="_blank">Manual para el desarrollador.</a>
+En este documento tienen las siguientes secciones:
+* Introducción	
+* Arquitecta de la aplicación.
+* Relación entre las vistas, controladores y servicios.
+* Inventario de pantallas (Screenshots).
+* Listado de archivos y pantallas relacionadas.
+* Estructura de archivos del proyecto.
+* Detalle de los archivos con sus pantallas y funcionalidades.
+* DESCRIPCIÓN DE LA SECCIÓN DE LA CALCULADORA.
+* DESCRIPCIÓN DE LA SECCIÓN DE LOS RETOS.
+* DESCRIPCIÓN DE LA SECCIÓN DE DEFINICIONES.	
+* DESCRIPCIÓN DE LA SECCIÓN DE CONFIGURACIÓN.	
+* Estructura de las tablas SQLite.
+
+
 
 
 <a name="config" />
-##Configuración avanzada para desarrollo
+##Ejecutar y validar el funcionamiento del proyecto.
 A continuación se describen de manera detallada, los pasos para probar la aplicación configurando el ambiente de trabajo para desarrollo.
 
 Empezaremos describiendo los pasos para descargar los archivos y probando el proyecto vía web.
