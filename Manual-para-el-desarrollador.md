@@ -136,6 +136,8 @@ Para poder probar sobre dispositivos físicos  iOS (Iphone) se debe crear el res
 
 > http://ionicframework.com/docs/guide/testing.html
 
+> http://junerockwell.com/how-to-run-ionic-on-real-devices/
+
 ##Versiones de sistemas operativos soportadas
 Ionic framework soporta desde iOS 6+, and Android 4.0+. sin embargo debido a la gran cantidad de dispositivos Android, es posible que en algunos no llegue a funcionar al 100%.
 
