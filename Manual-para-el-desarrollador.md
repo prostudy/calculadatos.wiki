@@ -80,7 +80,17 @@ Una vez que se han descargado los archivos del repositorio, se generan los archi
 En este momento se generan los archivos necesarios para publicar nuestra aplicación para plataformas Android:
 <img src="http://calculadatos.getsir.mx/descargas/images/androidFiles.png"/><br>
 
-Se puede instalar el archivo apk generado.
+Se puede instalar el archivo apk generado, el cual se puede transferir por medio de USB.
+
+Ingresar a la Configuración del dispositivo y en la parte de seguridad  permitir la instalación de aplicaciones que no son de la tienda de aplicaciones, habilitar la opción de Orígenes desconocidos, como se muestra en la siguiente imagen:
+
+<img src="http://calculadatos.getsir.mx/descargas/images/origenesDesconocidos.png" width="20%"/>
+
+Por último, instalar:
+
+<img src="http://calculadatos.getsir.mx/descargas/images/install1.png" width="20%"/>
+<img src="http://calculadatos.getsir.mx/descargas/images/install2.png" width="20%"/>
+<img src="http://calculadatos.getsir.mx/descargas/images/install3.png" width="20%"/>
 
 
 9.-Construir el proyecto para iOS ejecutar **ionic platform add ios**. 
