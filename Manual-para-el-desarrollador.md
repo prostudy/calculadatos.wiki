@@ -12,7 +12,7 @@
 ##Descargar Manual para el desarrollador
 El **manual completo para el  desarrollador** está disponible en la página oficial:
 <a href="http://calculadatos.getsir.mx/descargas/ManualdelDesarrollador.pdf"target="_blank">Manual para el desarrollador.</a>
-En este documento tienen las siguientes secciones:
+En este documento se tienen las siguientes secciones:
 * Introducción	
 * Arquitecta de la aplicación.
 * Relación entre las vistas, controladores y servicios.
