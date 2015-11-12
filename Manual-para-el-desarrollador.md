@@ -6,6 +6,7 @@
 * [Descargar Manual para el desarrollador.](#manual)
 * [Ejecutar y validar el funcionamiento del proyecto.](#config)
 * [Agregar las plataformas Android e iOS.](#android)
+* [Probar sobre dispositivos iOS](#devices)
 
 <hr>
 <a name="manual" />
@@ -125,10 +126,21 @@ Se puede ejecutar el proyecto sobre un simulador iPhone 4 (8.1) o superior.
 
 <hr>
 
+<a name="devices"/>
+###Probar sobre dispositivos iOS
+Para poder probar sobre dispositivos físicos  iOS (Iphone) se debe crear el respectivo **developer provisioning profile** en Apple developer portal.
+
+#####Referencias
+> http://ionicframework.com/docs/cli/run.html
+
+> http://ionicframework.com/docs/guide/testing.html
+
 ##Versiones de sistemas operativos soportadas
 Ionic framework soporta desde iOS 6+, and Android 4.0+. sin embargo debido a la gran cantidad de dispositivos Android, es posible que en algunos no llegue a funcionar al 100%.
 
 Para más información consultar [Documentación de Ionic Framework](http://ionicframework.com/docs/guide/installation.html)
+
+
 
 ### Enlaces de referencia:
 
