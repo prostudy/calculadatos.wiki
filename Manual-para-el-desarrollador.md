@@ -3,18 +3,23 @@
 ##Manual para el desarrollador
 
 ##Tabla de contenidos
-* [Manual para el desarrollador](#manual)
-* [Probar el proyecto por medio de un navegador web](#web)
-* [Probar el proyecto utilizando Xcode (plataforma iOS)](#ios)
+* [Descargar Manual para el desarrollador](#manual)
+* [Configuración avanzada para desarrollo](#config)
+* [Agregar las plataformas Android e iOS](#android)
 
 <hr>
 <a name="manual" />
+##Descargar Manual para el desarrollador
 El **manual completo para el  desarrollador** está disponible en la página oficial:
 <a href="http://calculadatos.getsir.mx/descargas/ManualdelDesarrollador.pdf"target="_blank">Manual para el desarrollador.</a>
 
 
-<a name="web" />
-##Configuración avanzada
+<a name="config" />
+##Configuración avanzada para desarrollo
+A continuación se describen de manera detallada, los pasos para probar la aplicación configurando el ambiente de trabajo para desarrollo.
+
+Empezaremos describiendo los pasos para descargar los archivos y probando el proyecto vía web.
+
 ####Probar el proyecto por medio de un navegador web.
 Antes de poder probar el proyecto es necesario configurar el ambiente de trabajo, para lo cual se necesitará instalar algunos paquetes.
 
@@ -46,18 +51,48 @@ Para mayor información consultar la página oficial de Ionic Framework http://i
 
 >Si se cuenta con las herramientas de desarrollador, como las que se integran en el navegador Chrome, se puede emular un dispositivo móvil como se muestra en la siguiente pantalla.
 
-<img src="http://calculadatos.getsir.mx/descargas/images/appweb.png"/>
+<img src="http://calculadatos.getsir.mx/descargas/images/appweb.png" width="50%"/>
 
-<hr>
-<a name="ios" />
-####Probar el proyecto utilizando Xcode (plataforma iOS)
-1.- Descargar el archivo zip que contiene todos los [archivos del proyecto Xcode.](http://calculadatos.getsir.mx/descargas/ios.zip)
+>  `ionic $ q`
 
-2.- Extraer el contenido de la carpeta y abrir el archivo principal CalculaDatos.xcodeproj del proyecto utilizando el entorno de desarrollo Xcode:
+Para detener la aplicación en modo web se debe escribir la letra **q** y presionar **Enter**:
+<img src="http://calculadatos.getsir.mx/descargas/images/stopserve.png"/>
+
+<a name="android"/>
+##Agregar las plataformas Android e iOS
+Una vez que se han descargado los archivos del repositorio, se generan los archivos para cada plataforma.
+
+6.- Construir el proyecto para Android ejecutar **ionic platform add android**. 
+> ` $/A/X/x/h/CalculaDatos>ionic platform add android `
+<img src="http://calculadatos.getsir.mx/descargas/images/addplatformAdnroid.png"/>
+
+7.- Generar los iconos y el splash **ionic resources --icon**:
+> ` $/A/X/x/h/CalculaDatos>ionic resources --icon `<br>
+<img src="http://calculadatos.getsir.mx/descargas/images/icongenerator.png"/>
+
+> ` $/A/X/x/h/CalculaDatos>ionic resources --splash ` <br>
+<img src="http://calculadatos.getsir.mx/descargas/images/splashgenerator.png"/><br>
+
+8.- Ahora se construye el proyecto para Android: 
+> ` $/A/X/x/h/CalculaDatos>ionic build android `
+<img src="http://calculadatos.getsir.mx/descargas/images/buildAndroid.png"/><br>
+
+En este momento se generan los archivos necesarios para publicar nuestra aplicación para plataformas Android:
+<img src="http://calculadatos.getsir.mx/descargas/images/androidFiles.png"/><br>
+
+Se puede instalar el archivo apk generado.
+
+
+9.-Construir el proyecto para iOS ejecutar **ionic platform add ios**. 
+> ` $/A/X/x/h/CalculaDatos>ionic platform add ios `
+
+> ` $/A/X/x/h/CalculaDatos>ionic build ios `
+
+En este punto se generan los archivos necesarios para publicar nuestra aplicación para plataformas iOS:
 
 <img src="http://calculadatos.getsir.mx/descargas/images/xcodeapp.png" width="35%"/>
 
-3.- Ejecutar el proyecto sobre un simulador iPhone 4 (8.1) o superior.
+Se puede ejecutar el proyecto sobre un simulador iPhone 4 (8.1) o superior.
 
 <img src="http://calculadatos.getsir.mx/descargas/images/runxcode.png" width="35%"/>
 
